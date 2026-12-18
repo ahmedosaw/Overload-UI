@@ -13,7 +13,7 @@ local player    = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 local camera    = Workspace.CurrentCamera
 
-local existingGui = playerGui:FindFirstChild("OVERLOAD UI V1.1")
+local existingGui = playerGui:FindFirstChild("OVERLOAD UI V1.2")
 if existingGui then
 	existingGui:Destroy()
 end
