@@ -1,4 +1,4 @@
--- Unobfuscated source provided for review and readability.
+-- Unobfuscated source provided for review and readability
 
 local Players              = game:GetService("Players")
 local UserInputService     = game:GetService("UserInputService")
