@@ -13,7 +13,7 @@ local player    = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 local camera    = Workspace.CurrentCamera
 
-local existingGui = playerGui:FindFirstChild("OVERLOAD UI V1.1")
+local existingGui = playerGui:FindFirstChild("OVERLOAD UI V1.2")
 if existingGui then
 	existingGui:Destroy()
 end
@@ -68,7 +68,7 @@ if game.PlaceId ~= TARGET_PLACE_ID then
 	local continueBtn = Instance.new("TextButton")
 	continueBtn.Size = UDim2.new(0.44, 0, 0, 36)
 	continueBtn.Position = UDim2.new(0.04, 0, 1, -48)
-	continueBtn.BackgroundColor3 = Color3.fromRGB(115, 75, 245)
+	continueBtn.BackgroundColor3 = Color3.fromRGB(37, 99, 235)
 	continueBtn.Text = "Load Anyway"
 	continueBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
 	continueBtn.Font = Enum.Font.GothamBold
@@ -329,7 +329,7 @@ local TopDownMiniMap = (function()
 		local strokeGradient = Instance.new("UIGradient")
 		strokeGradient.Color = ColorSequence.new({
 			ColorSequenceKeypoint.new(0, Color3.fromRGB(80, 180, 255)),
-			ColorSequenceKeypoint.new(0.5, Color3.fromRGB(150, 120, 255)),
+			ColorSequenceKeypoint.new(0.5, Color3.fromRGB(37, 99, 235)),
 			ColorSequenceKeypoint.new(1, Color3.fromRGB(80, 180, 255)),
 		})
 		strokeGradient.Rotation = 45
@@ -1410,7 +1410,7 @@ local function track(conn) table.insert(_connections, conn) return conn end
 local COLORS = {
 	bg = Color3.fromRGB(13, 13, 20), panel = Color3.fromRGB(20, 20, 32),
 	card = Color3.fromRGB(28, 28, 44), cardHover = Color3.fromRGB(38, 38, 58),
-	accent = Color3.fromRGB(139, 92, 246), accent2 = Color3.fromRGB(6, 182, 212),
+	accent = Color3.fromRGB(37, 99, 235), accent2 = Color3.fromRGB(6, 182, 212),
 	success = Color3.fromRGB(34, 197, 94), warning = Color3.fromRGB(245, 158, 11),
 	danger = Color3.fromRGB(239, 68, 68), text = Color3.fromRGB(248, 250, 252),
 	textMuted = Color3.fromRGB(148, 163, 184), border = Color3.fromRGB(42, 42, 62),
@@ -1500,8 +1500,8 @@ menuScale.Parent = mainFrame
 Instance.new("UICorner", mainFrame).CornerRadius = UDim.new(0, 14)
 local edgeColors = ColorSequence.new{
 	ColorSequenceKeypoint.new(0, Color3.fromRGB(34, 211, 238)),
-	ColorSequenceKeypoint.new(0.17, Color3.fromRGB(59, 130, 246)),
-	ColorSequenceKeypoint.new(0.34, Color3.fromRGB(139, 92, 246)),
+	ColorSequenceKeypoint.new(0.17, Color3.fromRGB(37, 99, 235)),
+	ColorSequenceKeypoint.new(0.34, Color3.fromRGB(37, 99, 235)),
 	ColorSequenceKeypoint.new(0.51, Color3.fromRGB(236, 72, 153)),
 	ColorSequenceKeypoint.new(0.68, Color3.fromRGB(249, 115, 22)),
 	ColorSequenceKeypoint.new(0.85, Color3.fromRGB(163, 230, 53)),
