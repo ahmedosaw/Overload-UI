@@ -1,4 +1,5 @@
 -- Unobfuscated source provided for review and readability
+
 local Players              = game:GetService("Players")
 local UserInputService     = game:GetService("UserInputService")
 local RunService           = game:GetService("RunService")
@@ -1562,7 +1563,7 @@ local title = Instance.new("TextLabel")
 title.Size = UDim2.new(1, -160, 1, 0)
 title.Position = UDim2.new(0, 32, 0, 0)
 title.BackgroundTransparency = 1
-title.Text = "⚡ OVERLOAD UI V1.1"
+title.Text = "⚡ OVERLOAD UI V1.2"
 title.TextColor3 = COLORS.text
 title.Font = Enum.Font.GothamBold
 title.TextSize = 15
