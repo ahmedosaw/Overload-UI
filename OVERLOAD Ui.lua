@@ -1,5 +1,4 @@
 -- Unobfuscated source provided for review and readability
-
 local Players              = game:GetService("Players")
 local UserInputService     = game:GetService("UserInputService")
 local RunService           = game:GetService("RunService")
@@ -13,7 +12,7 @@ local player    = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 local camera    = Workspace.CurrentCamera
 
-local existingGui = playerGui:FindFirstChild("OVERLOAD UI V1.2")
+local existingGui = playerGui:FindFirstChild("OVERLOAD UI V1.1")
 if existingGui then
 	existingGui:Destroy()
 end
@@ -236,14 +235,14 @@ local TopDownMiniMap = (function()
 		return mapEntries, cartEntries
 	end
 
-	-- 🆕 دالة التحقق وتحديث العربات (تتأكد من وجودها في الـ workspace)
+	-- دالة التحقق وتحديث العربات (تتأكد من وجودها في الـ workspace)
 	local function updateCartsOnly(cartEntries, mapEntries)
 		for i = #cartEntries, 1, -1 do
 			local entry = cartEntries[i]
 			local source = entry.source
 			local clone = entry.clone
 
-			-- 🆕 التحقق الصارم: هل الجزء موجود ولم يتم تدميره أو نقله خارج العالم؟
+			-- التحقق الصارم: هل الجزء موجود ولم يتم تدميره أو نقله خارج العالم؟
 			if not source or not source.Parent or not source:IsDescendantOf(workspace) then
 				clone:Destroy()
 				table.remove(cartEntries, i)
@@ -920,7 +919,7 @@ local TopDownMiniMap = (function()
 				local counterChanged = false
 				for i = #mapEntries, 1, -1 do
 					local entry = mapEntries[i]
-					-- 🆕 التحقق من الـ workspace
+					-- التحقق من الـ workspace
 					if not entry.source or not entry.source.Parent or not entry.source:IsDescendantOf(workspace) then
 						entry.clone:Destroy()
 						table.remove(mapEntries, i)
@@ -6150,7 +6149,7 @@ local resetCruiseVisuals = (function()
 		if isCapturingKeybind or cc.cleanedUp or (state and state.destroyed) then return end
 		if input.UserInputType ~= Enum.UserInputType.Keyboard then return end
 
-		-- ✅ إغلاق نافذة المعلومات بضغط زر X في الكيبورد
+		-- إغلاق نافذة المعلومات بضغط زر X في الكيبورد
 		if input.KeyCode == Enum.KeyCode.X then
 			if ccPopupFrame and ccPopupFrame.Visible then
 				if not (cc.customBox and cc.customBox:IsFocused()) then
@@ -6169,7 +6168,7 @@ local resetCruiseVisuals = (function()
 			if text == "" then text = "[CC LOG] لا توجد سجلات بعد." end
 			local ok = pcall(function() setclipboard(text) end)
 			if ok then
-				notify("📋 تم نسخ Cruise Log (" .. #cc.logLines .. " سطر)", "success")
+				notify("تم نسخ Cruise Log (" .. #cc.logLines .. " سطر)", "success")
 			else
 				print("=== COPIED LOG ===\n" .. text)
 			end
@@ -6294,7 +6293,7 @@ local resetCruiseVisuals = (function()
 	grid.SortOrder = Enum.SortOrder.LayoutOrder
 	grid.Parent = gridHolder
 
-	-- ✅ customBox بعرض كامل + علامة ? بالداخل
+	-- customBox بعرض كامل + علامة ? بالداخل
 	local customBox = Instance.new("TextBox")
 	customBox.Size = UDim2.new(1, -20, 0, 26)
 	customBox.Position = UDim2.new(0, 10, 0, 138)
@@ -6314,7 +6313,7 @@ local resetCruiseVisuals = (function()
 
 	createHelpIcon(customBox, "Custom Speed", UDim2.new(1, -22, 0.5, -8), UDim2.new(0, 16, 0, 16))
 
-	-- ✅ throttleBtn بعرض كامل + علامة ? بالداخل
+	-- throttleBtn بعرض كامل + علامة ? بالداخل
 	local throttleBtn = Instance.new("TextButton")
 	throttleBtn.Name = "ThrottleReadoutButton"
 	throttleBtn.Size = UDim2.new(1, -20, 0, 26)
@@ -6349,7 +6348,7 @@ local resetCruiseVisuals = (function()
 		if hum then hookHumanoidForReadout(hum) end
 	end)
 
-	-- ✅ wsBtn بعرض كامل + علامة ? بالداخل
+	-- wsBtn بعرض كامل + علامة ? بالداخل
 	local wsBtn = Instance.new("TextButton")
 	wsBtn.Name = "AutoCancelWSButton"
 	wsBtn.Size = UDim2.new(1, -20, 0, 26)
